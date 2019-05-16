@@ -20,3 +20,6 @@ Sure thing!
 
 The easiest way to use Overpass is through a website called [Overpass Turbo](http://overpass-turbo.eu/), created by Martin Raifer.
 
+![A screenshot of the Overpass Turbo web site](https://user-images.githubusercontent.com/120452/57870780-0ce35b00-77c5-11e9-9c84-662ca5241316.jpg)
+
+On the left hand side is where you enter your question in Overpass language, which we will learn in this guide. The map on the right will show you 
